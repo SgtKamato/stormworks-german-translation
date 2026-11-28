@@ -18,3 +18,7 @@ Die Datei hat im Originalzustand 7079 Zeilen
 Von Zeit zur Zeit wird es Aktuallisierungen im SteamWorkshop geben.
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2848295554
+
+### Sprache ohne Workshop nutzen
+
+Wenn ihr die Übersetzung ohne den Workshop nutzen wollt dann ladet euch die .tsv und die .xml runter und schiebt sie nach "%APPDATA%\Stormworks\data\languages"
