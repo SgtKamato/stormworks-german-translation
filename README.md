@@ -1,24 +1,43 @@
 # Stormworks German Translation
-Stormworks: Build and Rescue German Translation
 
-Ich möchte gerne Stormworks: Build and Rescue in Deutsch übersetzen, da die Übersetzungen im Workshop leider nicht mehr Funktionieren oder sehr alt sind. Ich hoffe dabei auf Unterstützung von anderen da es sehr viel Text ist.
+**Deutsche Übersetzung für *Stormworks: Build and Rescue***
 
-## Datei Aufbau
-```
-ID    Beschreibung    Original    Übersetzt
+Ich arbeite an einer deutschen Übersetzung für *Stormworks: Build and Rescue*. Viele der Übersetzungen im Steam Workshop funktionieren nicht mehr oder sind veraltet. Da das Spiel zahlreiche Texte enthält, freue ich mich über jede Unterstützung.
+
+## Fehler melden und mithelfen
+
+Wenn ihr Fehler entdeckt oder fehlende Übersetzungen findet, könnt ihr sie unter [GitHub Issues](https://github.com/SgtKamato/stormworks-german-translation/issues) melden.
+
+Ihr könnt das Projekt auch forken, die Übersetzung selbst korrigieren und anschließend einen Pull Request erstellen. Ich schaue mir eure Änderungen dann an.
+
+## Aufbau der Übersetzungsdatei
+
+Die Datei enthält die folgenden Spalten: ID, Beschreibung, Originaltext und Übersetzung.
+
+```text
+ID    Beschreibung    Original    Übersetzung
 N/A   N/A             Game        Spiel
 N/A   N/A             Start       Starten
 N/A   N/A             Load        Laden
 N/A   N/A             Save        Speichern
-etc.
+...
 ```
 
-Die Datei hat im Originalzustand 7079 Zeilen
+Die ursprüngliche Datei umfasst **7.079 Zeilen**.
 
-Von Zeit zur Zeit wird es Aktuallisierungen im SteamWorkshop geben.
+## Updates
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2848295554
+Von Zeit zu Zeit veröffentliche ich aktualisierte Versionen im Steam Workshop:
 
-### Sprache ohne Workshop nutzen
+[Stormworks German Translation im Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2848295554)
 
-Wenn ihr die Übersetzung ohne den Workshop nutzen wollt dann ladet euch die .tsv und die .xml runter und schiebt sie nach "%APPDATA%\Stormworks\data\languages"
+## Übersetzung ohne Workshop installieren
+
+Ihr könnt die Übersetzung auch ohne den Steam Workshop verwenden:
+
+1. Ladet die Dateien `.tsv` und `.xml` herunter.
+2. Verschiebt beide Dateien in diesen Ordner:
+
+   ```text
+   %APPDATA%\Stormworks\data\languages
+   ```
